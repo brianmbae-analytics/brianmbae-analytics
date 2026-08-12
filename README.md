@@ -109,9 +109,9 @@ I'm currently building a portfolio of projects covering:
 
 I'm open to opportunities, collaborations and projects related to **Data Analytics, Business Intelligence and Data Science**.
 
-📧 Email: *Add your professional email here*
+📧 Email: mbaemwarania@gmail.com
 
-💼 LinkedIn: *Add your LinkedIn profile here*
+💼 LinkedIn: www.linkedin.com/in/brian-mbae-598070223
 
 ---
 
