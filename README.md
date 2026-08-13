@@ -91,18 +91,6 @@ My goal is to become a highly skilled **Data Analyst** capable of combining tech
 
 ---
 
-## 📂 Portfolio
-
-I'm currently building a portfolio of projects covering:
-
-| Project | Tools | Status |
-|---|---|---|
-| 🏦 Bank Loan Portfolio & Risk Analysis | SQL, MySQL, Power BI | ✅ Completed |
-| 📊 Sales Analysis | SQL, Power BI | 🔄 Coming Soon |
-| 🐍 Python Data Analysis | Python, Pandas | 🔄 Coming Soon |
-| 📈 Business Intelligence Dashboard | Power BI, DAX | 🔄 Coming Soon |
-| 🔬 End-to-End Data Science Project | Python, SQL, Power BI | 🔄 Coming Soon |
-
 ---
 
 ## 📫 Connect With Me
